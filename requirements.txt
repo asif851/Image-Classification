@@ -1,0 +1,15 @@
+# Python 3.10 or newer
+pandas==3.0.6
+numpy==2.5.4
+matplotlib==3.11.2
+seaborn==0.13.2
+scikit-learn==1.9.1
+nltk==3.10.4
+scipy==1.18.1
+
+# CIFAR-10 image project (CPU build; use tensorflow instead on a GPU machine)
+tensorflow-cpu==2.22.0
+
+# CIFAR-10 web app (Streamlit)
+streamlit==1.68.0
+opencv-python-headless==5.1.0.95
